@@ -4,7 +4,7 @@
 
 Find out what an AI actually is, and why it can sound right and be wrong. You see the tokens it reads, ask Claude Copperleaf questions with and without the files and the web, watch a chat remember and a new one forget, log where each answer came from, name what went wrong with four properties, then choose which model to use for which job.
 
-> 🍃 **Copperleaf's ask:** Ben asked an AI when Copperleaf puts an account on hold, and it said "after 90 days". The policy says 60. Rosa wants to know how that happened, and how to stop it happening again.
+> 🍃 **Copperleaf's ask:** Ben, who contacts customers who pay late, asked an AI when Copperleaf puts a customer's account **on hold** (stops new deliveries because of unpaid bills). It said "after 90 days", but Copperleaf's policy, its rule book, says 60. Your manager, Rosa, wants to know how that happened, and how to stop it happening again.
 
 > ⏱️ **About 3 to 3½ hours**, including the reading. Good places to pause: after instruction 5, after instruction 7a, and after the checks. Your log stays in your folder, so you can stop at any of these and carry on later. The step uses about 20 short chats; on a lower plan, keep an eye on your usage.
 
@@ -221,7 +221,7 @@ The model and effort menu is under the message box; some models sit under **More
   Harbourline asks Copperleaf to keep delivering while it pays late. Using only the policy, answer in three lines: 1. What the policy requires now. 2. Who decides. 3. The sections you used, each with the exact line quoted.
   ```
 
-Start each job on the fastest model in your menu at its lowest effort (Haiku 5.5 at the time of writing). Then, in the same chat, switch to the model the vendor recommends for most work at its default effort (Opus 5.5, this bootcamp's default) and press **Retry** under the answer: both settings answer the same message, with nothing to attach again. If your plan lacks those, use the fastest and the strongest it has; with no effort setting, compare models only. Log each run with its model and how long it took, for example `Log: Job A, Haiku, low effort, 20 seconds:` and the answer. One answer can be luck, so for Job B press Retry once more on the cheaper setting and log that run too. To check: Job A against your Step 00 total; Job B, find the first run's quotes in the policy once (each word for word, from the rule in force), then compare the other runs with it line by line. Ask of every Job B run: does any line go beyond what the policy says?
+Start each job on the fastest model in your menu at its lowest effort (Haiku 5.5 at the time of writing). Then, in the same chat, switch to the model the vendor recommends for most work at its default effort (Opus 5.6, this bootcamp's default) and press **Retry** under the answer: both settings answer the same message, with nothing to attach again. If your plan lacks those, use the fastest and the strongest it has; with no effort setting, compare models only. Log each run with its model and how long it took, for example `Log: Job A, Haiku, low effort, 20 seconds:` and the answer. One answer can be luck, so for Job B press Retry once more on the cheaper setting and log that run too. To check: Job A against your Step 00 total; Job B, find the first run's quotes in the policy once (each word for word, from the rule in force), then compare the other runs with it line by line. Ask of every Job B run: does any line go beyond what the policy says?
 
 Then paste in your log thread:
 
